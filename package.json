@@ -1,0 +1,12 @@
+{
+  "name": "vsx-tracking-proxy",
+  "version": "1.0.0",
+  "description": "Proxy sécurisé entre Shopify et l'API Geodis pour le suivi de commande VSX",
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "dev": "vercel dev"
+  }
+}
